@@ -200,8 +200,10 @@ Bloom.locales.en = {
       instruction: "Tap the three things on your list.",
       list: "My little checklist",
       items: ["A book", "Water", "A pencil"],
+      distractors: { scissors: "Scissors", toy: "A toy" },
       start: "One little choice at a time. You’ve got this.",
       progress: "Lovely! What’s next on your list?",
+      retry: "Not quite! That’s not on your list. Try a book, water or a pencil.",
       success: "All packed! A little win worth celebrating. ✧",
     },
     laundry: {

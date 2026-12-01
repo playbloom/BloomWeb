@@ -61,11 +61,29 @@ def run_case(browser, width, language, touch, legacy_media=False):
           return target.top >= header.bottom - 2 && target.top < header.bottom + 50;
         }""", arg=href)
     activate(page, '#navigation a[href="#world"]', touch)
+    assert page.locator(".item-button").count() == 5
+    assert page.locator(".packing-list > span").count() == 3
+    for wrong_item in ["scissors", "toy"]:
+        activate(page, f'[data-item="{wrong_item}"]', touch)
+        assert page.locator(".item-button.selected").count() == 0
+        assert page.locator(".packing-list .done").count() == 0
+        assert page.locator("#game-feedback").inner_text().startswith(
+            "اختيار غير صحيح" if language == "ar" else "Not quite!"
+        )
+        assert not page.locator(f'[data-item="{wrong_item}"]').is_disabled()
     for item in ["book", "water", "pencil"]:
         activate(page, f'[data-item="{item}"]', touch)
+        if item == "book":
+            activate(page, '[data-item="toy"]', touch)
+            assert page.locator(".item-button.selected").count() == 1
+            assert page.locator(".packing-list .done").count() == 1
     assert page.locator(".item-button.selected").count() == 3
+    assert page.locator("#game-feedback").inner_text().startswith(
+        "الحقيبة جاهزة!" if language == "ar" else "All packed!"
+    )
     activate(page, "#reset-game", touch)
-    assert page.locator(".item-button:not(:disabled)").count() == 3
+    assert page.locator(".item-button:not(:disabled)").count() == 5
+    assert page.locator(".packing-list .done").count() == 0
     activate(page, "#tab-laundry", touch)
     activate(page, '[data-item="pink"]', touch)
     assert page.locator(".item-button.selected").count() == 0

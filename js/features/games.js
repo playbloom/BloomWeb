@@ -41,6 +41,9 @@ Bloom.games = {
       for (const [index, item] of items.entries()) {
         options += makeItem(copy.items[index], icon[item], item);
       }
+      for (const [item, label] of Object.entries(copy.distractors)) {
+        options += makeItem(label, icon[item], item);
+      }
     } else if (currentGame === "laundry") {
       stage = `<div class="laundry-shirt">${icon.shirt}</div><span aria-hidden="true" style="color:#b2a88c;font-size:28px">${selected.has("blue") ? "✓" : "→"}</span><div class="laundry-basket" aria-hidden="true">${selected.has("blue") ? "✓" : "?"}</div>`;
       options =
@@ -63,7 +66,7 @@ Bloom.games = {
         );
     }
     $("#preview-content").innerHTML =
-      `<h4 class="preview-question">${copy.question}</h4><p class="preview-instruction">${copy.instruction}</p><div class="preview-stage">${stage}</div><div class="item-options">${options}</div>`;
+      `<h4 class="preview-question">${copy.question}</h4><p class="preview-instruction">${copy.instruction}</p><div class="preview-stage">${stage}</div><div class="item-options${currentGame === "bag" ? " item-options-bag" : ""}">${options}</div>`;
     if (
       (currentGame === "laundry" && selected.has("blue")) ||
       (currentGame === "market" && selected.has("apple"))
@@ -73,6 +76,10 @@ Bloom.games = {
       }
     }
     $("#game-feedback").textContent = copy[feedbackKey] || copy.start;
+    $("#game-feedback").classList.toggle(
+      "bag-retry",
+      currentGame === "bag" && feedbackKey === "retry",
+    );
   },
 
   // Select an activity, clear its progress, and update the accessible tabs.
@@ -130,8 +137,12 @@ Bloom.games = {
     if (!button || button.disabled) return;
     const item = button.dataset.item;
     if (games.current === "bag") {
-      games.selected.add(item);
-      games.feedbackKey = games.selected.size === 3 ? "success" : "progress";
+      if (["book", "water", "pencil"].includes(item)) {
+        games.selected.add(item);
+        games.feedbackKey = games.selected.size === 3 ? "success" : "progress";
+      } else {
+        games.feedbackKey = "retry";
+      }
     } else {
       const correct = games.current === "laundry" ? "blue" : "apple";
       if (item === correct) {

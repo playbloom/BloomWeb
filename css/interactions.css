@@ -55,6 +55,21 @@ html {
   min-height: 72px;
   position: relative;
 }
+/* Keep the bag's extra choices within its preview on narrow screens. */
+.item-options-bag {
+  flex-wrap: wrap;
+  max-width: 310px;
+  margin-inline: auto;
+}
+.item-options-bag .item-button {
+  flex: 0 1 calc((100% - 16px) / 3);
+}
+.game-feedback.bag-retry {
+  color: #805868;
+}
+html[data-theme="dark"] .game-feedback.bag-retry {
+  color: #e1b9c9;
+}
 .item-button svg,
 .item-button svg * {
   pointer-events: none;

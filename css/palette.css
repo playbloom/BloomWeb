@@ -1,0 +1,474 @@
+/* Colour-only overrides based on the supplied pink, blush, cream, and apricot palette. */
+:root {
+  --soft-sage-white: #fff4de;
+  --dusty-pink: #ffced8;
+  --paper: var(--soft-sage-white);
+  --ink: #403136;
+  --muted: #65504f;
+  --purple: #804456;
+  --lavender: var(--dusty-pink);
+  --sage: #ffe8c4;
+  --peach: #ffdddd;
+  --rose: var(--dusty-pink);
+  --line: #e4cabc;
+  --surface: #fff9ed;
+  --sage-panel: #ffe8c4;
+  --pink-panel: #ffdddd;
+  --pink-soft: #ffdddd;
+  --pink-ink: #804456;
+  --sage-ink: #70522e;
+  --accent-muted: #b67e8c;
+  --sage-accent: #c8a16c;
+  --header-surface: #fff4deed;
+  --field-surface: #fff9ed;
+  --field-border: #c8ac98;
+}
+
+html[data-theme="dark"]:root {
+  --paper: #151112;
+  --ink: var(--soft-sage-white);
+  --muted: #d2bcb6;
+  --purple: var(--dusty-pink);
+  --lavender: #3a282f;
+  --sage: #30271d;
+  --peach: #3a2928;
+  --rose: #3a282f;
+  --line: #534039;
+  --surface: #21191a;
+  --sage-panel: #30271d;
+  --pink-panel: #342427;
+  --pink-soft: #3a282f;
+  --pink-ink: var(--dusty-pink);
+  --sage-ink: #ffe8c4;
+  --accent-muted: #d5a1ae;
+  --sage-accent: #dfba83;
+  --header-surface: #151112ed;
+  --field-surface: #2b2022;
+  --field-border: #8a6c63;
+}
+
+/* Shared text and controls. */
+html:root .header {
+  background: var(--header-surface);
+  border-color: var(--line);
+}
+html:root em,
+html:root .eyebrow,
+html:root .tiny-brand,
+html:root .story-facts strong,
+html:root .connect-email,
+html:root .game-invitation p {
+  color: var(--pink-ink);
+}
+html:root .button {
+  background: var(--dusty-pink);
+  color: #4c3039;
+}
+html:root .button:hover {
+  background: #f5b9c7;
+  box-shadow: 0 7px 20px #80445620;
+}
+html:root .text-link {
+  border-color: var(--accent-muted);
+}
+html:root .text-link:hover {
+  color: var(--pink-ink);
+}
+html:root button:focus-visible,
+html:root a:focus-visible,
+html:root summary:focus-visible,
+html:root input:focus-visible,
+html:root select:focus-visible,
+html:root textarea:focus-visible {
+  outline-color: var(--pink-ink);
+}
+html:root .theme-button,
+html:root .calm-button {
+  background: var(--surface);
+  border-color: var(--line);
+}
+html:root .calm-button[aria-pressed="true"] {
+  background: var(--pink-soft);
+  border-color: var(--accent-muted);
+}
+html:root .status-dot {
+  background: var(--sage-accent);
+  box-shadow: 0 0 0 4px #c8a16c14;
+}
+html:root .meta-divider {
+  background: var(--line);
+}
+html:root .hero-meta,
+html:root .card-number,
+html:root .game-description .prototype-note,
+html:root .dashboard-parent,
+html:root .dashboard-greeting > span,
+html:root .dashboard-tags,
+html:root .chart-row,
+html:root .story-facts span,
+html:root .footer-thought,
+html:root .footer-bottom,
+html:root .values-strip,
+html:root .art-caption,
+html:root .care-grid p {
+  color: var(--muted);
+}
+
+/* Hero illustrations retain their geometry and original character artwork. */
+html:root .hero-art:before {
+  background: radial-gradient(
+    ellipse,
+    #ffced880 15%,
+    #ffdddd44 55%,
+    #fff4de00 75%
+  );
+}
+html[data-theme="dark"]:root .hero-art:before {
+  background: radial-gradient(
+    ellipse,
+    #ffced818 15%,
+    #ffdddd0c 55%,
+    #15111200 75%
+  );
+}
+html:root .art-orbit {
+  border-color: var(--accent-muted);
+}
+html:root .orbit-two {
+  border-color: var(--sage-accent);
+}
+html:root .character-ground {
+  background: var(--sage-panel);
+}
+html:root .floating-note,
+html:root .hello-note:after,
+html:root .growth-note {
+  background: var(--surface);
+  border-color: var(--line);
+}
+html:root .floating-note {
+  box-shadow: 0 8px 25px #80445606;
+}
+html:root .growth-note {
+  box-shadow: 0 12px 30px #8044560b;
+}
+html:root .activity-tile {
+  border-color: #fff4de88;
+  box-shadow: 0 12px 35px #70522e08;
+}
+html[data-theme="dark"]:root .activity-tile {
+  border-color: #fff4de12;
+}
+html:root .house-tile {
+  background: var(--sage-panel);
+}
+html:root .bag-tile {
+  background: var(--pink-panel);
+}
+html:root .house-roof {
+  background: #dfba83;
+}
+html:root .house-body {
+  background: #fff4de;
+  border-color: #b99b79;
+}
+html:root .house-body i {
+  background: #ffdddd;
+  border-color: #b99b79;
+}
+html:root .house-body b {
+  background: #d8a1ae;
+}
+html:root .house-bush {
+  background: #c8a16c;
+}
+html:root .backpack {
+  background: #ffced8;
+  border-color: #b67e8c;
+  box-shadow: inset -6px -3px 0 #e1aab6;
+}
+html:root .backpack:before {
+  border-color: #b67e8c;
+}
+html:root .backpack i {
+  border-color: #fff4de;
+}
+html:root .backpack b {
+  background: #ffdddd;
+  border-color: #b67e8c;
+}
+html:root .backpack span {
+  background: #ffe8c4;
+}
+html:root .growth-icon {
+  background: var(--sage-panel);
+  color: var(--sage-ink);
+}
+html:root .hello-note > span:last-child,
+html:root .small-flower,
+html:root .star-one,
+html:root .star-two,
+html:root .values-strip i,
+html:root .game-invitation > span,
+html:root .chart-title > span:last-child,
+html:root .dashboard-insight > span,
+html:root .parent-sticker > span:first-child,
+html:root .care-grid article > span,
+html:root .research-note > span,
+html:root .faq-list summary > span:last-child,
+html:root .instagram-link svg {
+  color: var(--accent-muted);
+}
+html:root .title-spark,
+html:root .growth-note > span:last-child,
+html:root .tiny-brand > span,
+html:root .story-flower {
+  color: var(--sage-accent);
+}
+
+/* Section surfaces and interactive preview chrome. */
+html:root .why-card {
+  background: var(--surface);
+  border-color: var(--line);
+}
+html:root .why-card:hover {
+  border-color: var(--accent-muted);
+}
+html:root .why-card .line-icon,
+html:root .why-card:nth-child(3) .line-icon {
+  background: var(--pink-soft);
+  color: var(--pink-ink);
+}
+html:root .why-card:nth-child(2) .line-icon {
+  background: var(--sage-panel);
+  color: var(--sage-ink);
+}
+html:root .world-section,
+html:root .connect-section {
+  background: var(--pink-panel);
+}
+html:root .game-tabs {
+  background: var(--surface);
+  border-color: var(--line);
+}
+html:root .game-tabs button {
+  color: var(--muted);
+}
+html:root .game-tabs button[aria-selected="true"] {
+  background: var(--sage-panel);
+  color: var(--ink);
+  box-shadow: 0 2px 8px #70522e0b;
+}
+html:root .game-panel {
+  background: var(--paper);
+  border-color: var(--surface);
+}
+html:root .pill,
+html:root .dashboard-tags .pill {
+  background: var(--sage-panel);
+  color: var(--sage-ink);
+}
+html:root .skill-chips span {
+  border-color: var(--accent-muted);
+  color: var(--pink-ink);
+}
+html:root .mini-game {
+  background: var(--sage-panel);
+  border-color: var(--surface);
+  box-shadow: 0 15px 35px #70522e08;
+}
+html:root .reset-button {
+  background: var(--surface);
+  color: var(--ink);
+}
+html:root .preview-label,
+html:root .packing-list span {
+  color: var(--muted);
+}
+html:root .item-button {
+  background: var(--surface);
+  border-color: var(--field-border);
+}
+html:root .item-button:hover:not(:disabled) {
+  background: var(--pink-soft);
+}
+html:root .item-button.selected {
+  background: var(--pink-soft);
+  border-color: var(--accent-muted);
+}
+html:root .item-button > span,
+html:root .item-button .market-price {
+  color: var(--ink);
+}
+html:root .packing-list {
+  background: var(--surface);
+  border-color: var(--field-border);
+}
+html:root .packing-list .done,
+html:root .game-feedback {
+  color: var(--sage-ink);
+}
+html:root .laundry-basket {
+  border-color: #c8a16c;
+  background: repeating-linear-gradient(90deg, #ffe8c4 0 7px, #fff4de 7px 13px);
+  color: #70522e;
+}
+html:root .laundry-basket:before {
+  background: #dfba83;
+}
+html:root .coin-stack {
+  border-color: #c8a16c;
+  box-shadow: inset 0 0 0 3px #fff4de;
+  background: #ffe8c4;
+  color: #70522e;
+}
+html:root .journey > div > span {
+  border-color: var(--accent-muted);
+  color: var(--pink-ink);
+}
+html:root .journey > i {
+  color: var(--accent-muted);
+}
+
+/* Neutral object colours; the laundry's blue and pink choices keep their meaning. */
+.mini-game svg [fill="#b5a4cc"] {
+  fill: #ffced8;
+}
+.mini-game svg [stroke="#8d79a6"] {
+  stroke: #b67e8c;
+}
+.mini-game svg [stroke="#f9f4ec"] {
+  stroke: #fff9ed;
+}
+.mini-game svg [fill="#e4c782"] {
+  fill: #ffe8c4;
+}
+.mini-game svg [stroke="#bda15e"] {
+  stroke: #b67e8c;
+}
+.mini-game svg [stroke="#ba969e"] {
+  stroke: #c8a16c;
+}
+.mini-game svg [fill="#dbb0be"] {
+  fill: #ffdddd;
+}
+.mini-game svg [stroke="#b58b9b"] {
+  stroke: #b67e8c;
+}
+.mini-game svg [fill="#a9b58a"] {
+  fill: #c8a16c;
+}
+.mini-game svg [fill="#d59794"] {
+  fill: #ffced8;
+}
+.mini-game svg [stroke="#b77f7c"] {
+  stroke: #b67e8c;
+}
+
+/* Parent dashboard, supporting sections, and footer accents. */
+html:root .parent-visual,
+html:root .care-section {
+  background: var(--sage-panel);
+}
+html:root .dashboard {
+  background: var(--surface);
+  border-color: var(--line);
+  box-shadow: 0 15px 35px #70522e10;
+}
+html:root .dashboard-header,
+html:root .dashboard-chart {
+  border-color: var(--line);
+}
+html:root .chart-row > div {
+  background: var(--sage-panel);
+}
+html:root .chart-row i {
+  background: #d8a1ae;
+}
+html:root .chart-row:nth-child(3) i {
+  background: #dfba83;
+}
+html:root .chart-row:nth-child(4) i {
+  background: #ffced8;
+}
+html:root .dashboard-insight {
+  background: var(--pink-soft);
+}
+html:root .time-chip,
+html:root .feature-list li > span {
+  background: var(--sage-panel);
+  color: var(--sage-ink);
+}
+html:root .parent-sticker {
+  background: var(--pink-soft);
+  border-color: #fff4de88;
+  box-shadow: 0 10px 25px #80445608;
+}
+html[data-theme="dark"]:root .parent-sticker {
+  border-color: #fff4de12;
+}
+html:root .parent-sticker > span:last-child {
+  color: var(--pink-ink);
+}
+html:root .visual-caption {
+  color: var(--sage-ink);
+}
+html:root .story-ring {
+  background: var(--pink-soft);
+}
+html:root .story-word {
+  color: var(--accent-muted);
+}
+html:root .story-word em {
+  color: var(--pink-ink);
+}
+html:root .qatar-note {
+  background: var(--surface);
+  border-color: var(--line);
+  color: var(--sage-ink);
+  box-shadow: 0 5px 20px #70522e08;
+}
+html:root .qatar-note > span:first-child {
+  color: var(--accent-muted);
+}
+html:root .connect-spark,
+html:root .connect-doodle {
+  color: var(--accent-muted);
+}
+html:root .connect-flower {
+  color: var(--sage-accent);
+}
+
+/* Dialogs and forms keep their existing spacing, focus, and validation behaviour. */
+html:root dialog {
+  background: var(--surface);
+  border-color: var(--line);
+  box-shadow: 0 25px 100px #40313625;
+}
+html:root dialog::backdrop {
+  background: #40313670;
+}
+html[data-theme="dark"]:root dialog::backdrop {
+  background: #000b;
+}
+html:root .dialog-close {
+  background: var(--pink-soft);
+  color: var(--ink);
+}
+html:root .dialog-close:hover {
+  background: var(--pink-panel);
+}
+html:root input,
+html:root select,
+html:root textarea {
+  background: var(--field-surface);
+  border-color: var(--field-border);
+  color: var(--ink);
+}
+html:root input::placeholder,
+html:root textarea::placeholder {
+  color: var(--muted);
+}
+html:root .skip-link {
+  background: var(--surface);
+}

@@ -1,6 +1,10 @@
 // Original SVG illustrations shared by all language versions of the previews.
 Bloom.icons = {
-  book: '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="6" width="31" height="37" rx="4" fill="#b5a4cc" stroke="#8d79a6" stroke-width="2"/><path d="M14 7v35M22 17h10M22 23h8" stroke="#f9f4ec" stroke-width="2"/><path d="M14 37h25" stroke="#8d79a6" stroke-width="2"/></svg>',
+  book: '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="6" width="31" height="37" rx="4" fill="#66a3bf" stroke="#3368a0" stroke-width="2"/><path d="M14 7v35M22 17h10M22 23h8" stroke="#f9f4ec" stroke-width="2"/><path d="M14 37h25" stroke="#3368a0" stroke-width="2"/></svg>',
+  scissors:
+    '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M19 28 34 6q3-3 3 2L26 31M29 28 14 6q-3-3-3 2l11 23" fill="#d7e3e8" stroke="#718896" stroke-width="2" stroke-linejoin="round"/><circle cx="15" cy="35" r="7" fill="none" stroke="#3368a0" stroke-width="4"/><circle cx="33" cy="35" r="7" fill="none" stroke="#66a3bf" stroke-width="4"/><circle cx="24" cy="24" r="2.5" fill="#718896"/></svg>',
+  toy:
+    '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="m8 15 16-8 16 8v21l-16 8-16-8Z" fill="#e8d5aa" stroke="#b89b68" stroke-width="2" stroke-linejoin="round"/><path d="m8 15 16 8 16-8M24 23v21" fill="none" stroke="#b89b68" stroke-width="2"/><path d="m15 12 16 8" stroke="#f9f4ec" stroke-width="3"/><circle cx="16" cy="29" r="4" fill="#66a3bf"/><path d="m32 25 4 5-4 5-4-5Z" fill="#d59794"/></svg>',
   water:
     '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="18" y="4" width="12" height="7" rx="2" fill="#829caa"/><path d="M18 12h12l4 8v20q0 4-4 4H18q-4 0-4-4V20Z" fill="#b9d8dc" stroke="#829caa" stroke-width="2"/><path d="M15 25h18v10H15" fill="#eaf1e7"/><path d="M24 21q-7 9 0 9t0-9" fill="#92bbc6"/></svg>',
   pencil:

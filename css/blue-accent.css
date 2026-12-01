@@ -1,0 +1,243 @@
+/* Replace purple accents with the supplied blues; retain cream, sage, and rose. */
+:root {
+  --purple: #3368a0;
+  --lavender: #e8f1f6;
+}
+html[data-theme="dark"]:root {
+  --purple: #66a3bf;
+  --lavender: #213440;
+}
+
+/* Buttons, labels, and small purple accents. */
+html:root .button {
+  background: #3368a0;
+}
+html:root .button:hover {
+  background: #285783;
+  box-shadow: 0 7px 20px #3368a020;
+}
+html:root .eyebrow,
+html:root .tiny-brand,
+html:root .game-invitation p,
+html:root .connect-email,
+html:root .story-facts strong {
+  color: #3368a0;
+}
+html:root button:focus-visible,
+html:root a:focus-visible,
+html:root summary:focus-visible,
+html:root input:focus-visible,
+html:root select:focus-visible,
+html:root textarea:focus-visible {
+  outline-color: #3368a0;
+}
+html:root .text-link {
+  border-color: #66a3bf;
+}
+html:root .small-flower,
+html:root .star-two,
+html:root .values-strip i,
+html:root .game-invitation > span,
+html:root .chart-title > span:last-child,
+html:root .dashboard-insight > span,
+html:root .research-note > span,
+html:root .faq-list summary > span:last-child,
+html:root .instagram-link svg {
+  color: #66a3bf;
+}
+html:root .art-caption {
+  color: #4f7188;
+}
+html:root .hero-meta,
+html:root .card-number,
+html:root .game-description .prototype-note,
+html:root .dashboard-parent,
+html:root .dashboard-greeting > span,
+html:root .dashboard-tags,
+html:root .chart-row,
+html:root .story-facts span,
+html:root .footer-thought,
+html:root .footer-bottom {
+  color: #566979;
+}
+html:root .meta-divider {
+  background: #cbdde6;
+}
+html:root .why-card:first-child .line-icon {
+  background: #e8f1f6;
+  color: #3368a0;
+}
+html:root .why-card:hover {
+  border-color: #9abfd0;
+}
+
+/* Lavender areas become pale blue, leaving every cream surface untouched. */
+html:root .world-section {
+  background: #e9f1f6;
+}
+html:root .connect-section {
+  background: #e3eef3;
+}
+html:root .game-tabs {
+  background: #f7fbfc77;
+  border-color: #f7fbfc88;
+}
+html:root .game-tabs button {
+  color: #4f6578;
+}
+html:root .skill-chips span {
+  color: #3368a0;
+  border-color: #c9dde7;
+}
+html:root .journey > div > span {
+  color: #3368a0;
+  border-color: #9abfd0;
+}
+html:root .journey > i {
+  color: #66a3bf;
+}
+html:root .dashboard-insight {
+  background: #e8f1f6;
+}
+html:root .chart-row > div {
+  background: #eef3f6;
+}
+html:root .chart-row:nth-child(2) i {
+  background: #66a3bf;
+}
+html:root .story-ring {
+  background: #e7eff3;
+}
+html:root .story-word {
+  color: #9abfd0;
+}
+html:root .story-word em {
+  color: #66a3bf;
+}
+html:root .connect-spark {
+  color: #8eb9cd;
+}
+html:root .dialog-close:hover {
+  background: #d3e5ee;
+}
+
+/* Original backpack and book shapes with blue fills and outlines. */
+html:root .backpack {
+  background: #66a3bf;
+  border-color: #3368a0;
+  box-shadow: inset -6px -3px 0 #4d88a7;
+}
+html:root .backpack:before {
+  border-color: #3368a0;
+}
+html:root .backpack i {
+  border-color: #d9eaf2;
+}
+html:root .backpack b {
+  background: #b4d3e0;
+  border-color: #3368a0;
+}
+html:root .hero-art:before {
+  background: radial-gradient(
+    ellipse,
+    #e8f1f6 15%,
+    #e4edf388 55%,
+    #faf8f300 75%
+  );
+}
+html:root .art-orbit {
+  border-color: #bfd5e1;
+}
+html:root .orbit-two {
+  border-color: #d7decf;
+}
+
+/* The same blue accent family in the existing dark theme. */
+html[data-theme="dark"]:root .button {
+  background: #66a3bf;
+  color: #10212e;
+}
+html[data-theme="dark"]:root .button:hover {
+  background: #8bbbd0;
+}
+html[data-theme="dark"]:root .calm-button[aria-pressed="true"] {
+  background: #29475b;
+}
+html[data-theme="dark"]:root .eyebrow,
+html[data-theme="dark"]:root .tiny-brand,
+html[data-theme="dark"]:root .game-invitation p,
+html[data-theme="dark"]:root .connect-email,
+html[data-theme="dark"]:root .story-facts strong {
+  color: #8bbbd0;
+}
+html[data-theme="dark"]:root .hero-art:before {
+  background: radial-gradient(ellipse, #20374b80, transparent 72%);
+}
+html[data-theme="dark"]:root .art-orbit {
+  border-color: #3c5c72;
+}
+html[data-theme="dark"]:root .orbit-two {
+  border-color: #424d3e;
+}
+html[data-theme="dark"]:root .why-card:first-child .line-icon {
+  background: #213440;
+  color: #8bbbd0;
+}
+html[data-theme="dark"]:root .world-section {
+  background: #19242c;
+}
+html[data-theme="dark"]:root .connect-section {
+  background: #1e303c;
+}
+html[data-theme="dark"]:root .game-tabs {
+  background: #121b22;
+  border-color: #304653;
+}
+html[data-theme="dark"]:root .game-tabs button {
+  color: #b7ccd8;
+}
+html[data-theme="dark"]:root .game-tabs button[aria-selected="true"] {
+  background: #29475b;
+  color: #eef6fa;
+}
+html[data-theme="dark"]:root .skill-chips span {
+  color: #8bbbd0;
+  border-color: #44637b;
+}
+html[data-theme="dark"]:root .journey > div > span {
+  color: #8bbbd0;
+}
+html[data-theme="dark"]:root .dashboard-insight {
+  background: #213440;
+}
+html[data-theme="dark"]:root .chart-row > div {
+  background: #263945;
+}
+html[data-theme="dark"]:root .story-ring {
+  background: #233541;
+}
+html[data-theme="dark"]:root .story-word {
+  color: #779eb5;
+}
+html[data-theme="dark"]:root .story-word em {
+  color: #8bbbd0;
+}
+html[data-theme="dark"]:root .connect-spark {
+  color: #52829c;
+}
+html[data-theme="dark"]:root .dialog-close:hover {
+  background: #34536a;
+}
+html[data-theme="dark"]:root .hero-meta,
+html[data-theme="dark"]:root .card-number,
+html[data-theme="dark"]:root .game-description .prototype-note,
+html[data-theme="dark"]:root .dashboard-parent,
+html[data-theme="dark"]:root .dashboard-greeting > span,
+html[data-theme="dark"]:root .dashboard-tags,
+html[data-theme="dark"]:root .chart-row,
+html[data-theme="dark"]:root .story-facts span,
+html[data-theme="dark"]:root .footer-thought,
+html[data-theme="dark"]:root .footer-bottom,
+html[data-theme="dark"]:root .art-caption {
+  color: #b7ccd8;
+}
