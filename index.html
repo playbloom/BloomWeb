@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#faf8f3" />
+    <meta
+      name="description"
+      content="Little moments of play. Everyday possibilities. Meet Bloom, a calm, game based life skills experience designed for children aged 8–11 with ADHD and autism."
+    />
+    <meta property="og:title" content="Bloom" />
+    <meta
+      property="og:description"
+      content="Discover a calmer way to practise everyday life skills. Made for different minds, growing at their own pace."
+    />
+    <meta property="og:type" content="website" />
+    <title>Bloom</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=DM+Serif+Display:ital@0;1&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Apply the initial theme before loading styles. -->
+    <script src="js/theme-init.js"></script>
+    <link rel="stylesheet" href="styles.css?v=3" />
+    <!-- Deferred classic scripts preserve loading order and local-file compatibility. -->
+    <script src="js/core.js" defer></script>
+    <script src="js/locales/en.js" defer></script>
+    <script src="js/locales/ar.js" defer></script>
+    <script src="js/data/icons.js" defer></script>
+    <script src="js/features/preferences.js" defer></script>
+    <script src="js/features/games.js" defer></script>
+    <script src="js/features/language.js" defer></script>
+    <script src="js/features/navigation.js" defer></script>
+    <script src="js/features/dialogs.js" defer></script>
+    <script src="js/features/booking.js" defer></script>
+    <script src="js/features/faq.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i="skip">Skip to content</a>
+    <header class="header">
+      <a class="brand" href="#main" aria-label="Bloom home"
+        ><img src="assets/bloom-logo.png" width="397" height="93" alt="Bloom"
+      /></a>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#why-bloom" data-i="navWhy">Why Bloom</a>
+        <a href="#world" data-i="navWorld">The little world</a>
+        <a href="#parents" data-i="navParents">For parents</a>
+        <a href="#story" data-i="navStory">Our story</a>
+      </nav>
+      <div class="header-actions">
+        <button
+          class="language-button"
+          id="language"
+          aria-label="Switch to Arabic"
+          ><span aria-hidden="true">◎</span>
+          <span id="language-label">العربية</span></button
+        >
+        <button
+          class="calm-button"
+          id="calm"
+          aria-pressed="false"
+          title="Reduce motion"
+          ><span aria-hidden="true">⌁</span
+          ><span class="sr-only" data-i="calmLabel">Reduce motion</span></button
+        >
+        <button
+          class="theme-button"
+          id="theme"
+          type="button"
+          aria-pressed="false"
+          aria-label="Dark theme"
+          title="Dark theme"
+          ><svg
+            class="theme-moon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M20.5 14.1A8.5 8.5 0 0 1 9.9 3.5 8.5 8.5 0 1 0 20.5 14.1Z"
+            /></svg
+          ><svg
+            class="theme-sun"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
+            /></svg
+        ></button>
+        <a class="button button-small header-demo" href="#connect"
+          ><span data-i="book">Book a demo</span
+          ><span aria-hidden="true">↗</span></a
+        >
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero section-wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow"
+            ><span class="status-dot"></span
+            ><span data-i="heroEyebrow"
+              >A little play. A world of possibility.</span
+            ></div
+          >
+          <h1 id="hero-title"
+            ><span data-i="heroLine1">Small steps.</span><br /><em
+              data-i="heroLine2"
+              >Wonderful</em
+            ><br /><span data-i="heroLine3">possibilities.</span
+            ><span class="title-spark" aria-hidden="true">✳</span></h1
+          >
+          <p class="hero-description" data-i="heroDescription"
+            >Everyday skills, discovered through play. A calm, caring world
+            designed for children with ADHD and autism, growing at their own
+            pace.</p
+          >
+          <div class="hero-buttons"
+            ><a class="button" href="#world"
+              ><span data-i="explore">Explore their little world</span
+              ><span aria-hidden="true">↗</span></a
+            ><a class="text-link" href="#connect"
+              ><span data-i="book">Book a demo</span
+              ><span aria-hidden="true">→</span></a
+            ></div
+          >
+          <div class="hero-meta"
+            ><span
+              ><span class="small-flower" aria-hidden="true">✿</span
+              ><span data-i="ages">For curious minds, ages 8–11</span></span
+            ><span class="meta-divider"></span
+            ><span data-i="madeQatar">Rooted in Qatar</span></div
+          >
+        </div>
+        <div
+          class="hero-art"
+          aria-label="Bloom's character in a playful world of everyday activities"
+          data-aria="heroArt"
+        >
+          <div class="art-orbit orbit-one"></div
+          ><div class="art-orbit orbit-two"></div>
+          <span class="art-star star-one" aria-hidden="true">✦</span
+          ><span class="art-star star-two" aria-hidden="true">✳</span>
+          <div class="floating-note hello-note"
+            ><span data-i="hello">Hi, little explorer!</span
+            ><span aria-hidden="true">♡</span></div
+          >
+          <div class="activity-tile house-tile"
+            ><div class="house-illustration" aria-hidden="true"
+              ><div class="house-roof"></div
+              ><div class="house-body"><i></i><i></i><b></b></div
+              ><div class="house-bush"></div></div
+            ><span data-i="home">A familiar place</span></div
+          >
+          <div class="activity-tile bag-tile"
+            ><div class="backpack" aria-hidden="true"
+              ><i></i><b></b><span></span></div
+            ><span data-i="littleReady">A little more ready</span></div
+          >
+          <div class="character-ground"></div>
+          <img
+            class="hero-character"
+            src="assets/bloom-wave.webp?v=2"
+            srcset="
+              assets/bloom-wave.webp?v=2  560w,
+              assets/bloom-wave-hd.webp  1120w
+            "
+            sizes="(max-width: 640px) 208px, 257px"
+            width="560"
+            height="970"
+            alt="The friendly Bloom character waving hello"
+            data-alt="characterAlt"
+            fetchpriority="high"
+          />
+          <div class="growth-note"
+            ><span class="growth-icon" aria-hidden="true">✓</span
+            ><div
+              ><strong data-i="ownPace">My own pace.</strong
+              ><span data-i="ownWay">My own way to bloom.</span></div
+            ><span aria-hidden="true">✧</span></div
+          >
+          <div class="art-caption"
+            ><span class="drawn-arrow" aria-hidden="true">⤴</span
+            ><span data-i="artCaption"
+              >A little friend. A big adventure.</span
+            ></div
+          >
+        </div>
+      </section>
+      <div class="values-strip section-wrap"
+        ><span
+          ><i aria-hidden="true">✳</i
+          ><span data-i="value1"
+            >Different minds. Equal possibilities.</span
+          ></span
+        ><span
+          ><i aria-hidden="true">⌁</i
+          ><span data-i="value2">Calm by design</span></span
+        ><span
+          ><i aria-hidden="true">♡</i
+          ><span data-i="value3">Play with purpose</span></span
+        ><span
+          ><i aria-hidden="true">◎</i
+          ><span data-i="value4">Arabic & English</span></span
+        ></div
+      >
+      <section id="why-bloom" class="why-section section-wrap section-space">
+        <div class="section-heading"
+          ><div
+            ><span class="eyebrow" data-i="whyEyebrow"
+              >THE LITTLE THINGS ARE BIG THINGS</span
+            ><h2
+              ><span data-i="whyTitle1">“I can do it” starts</span><br /><em
+                data-i="whyTitle2"
+                >with a little practice.</em
+              ></h2
+            ></div
+          ><p data-i="whyDescription"
+            >Packing a bag. Sorting the laundry. Choosing what to buy. Everyday
+            moments can ask a lot of a developing mind. Bloom makes space to
+            practise them, one gentle step at a time.</p
+          ></div
+        >
+        <div class="why-grid">
+          <article class="why-card"
+            ><span class="line-icon" aria-hidden="true">⌁</span
+            ><span class="card-number">01</span
+            ><h3 data-i="why1Title">Real life, made playful.</h3
+            ><p data-i="why1Description"
+              >Familiar places and small, meaningful tasks connect screen time
+              to the world children know.</p
+            ></article
+          >
+          <article class="why-card"
+            ><span class="line-icon" aria-hidden="true">✿</span
+            ><span class="card-number">02</span
+            ><h3 data-i="why2Title">Room to be themselves.</h3
+            ><p data-i="why2Description"
+              >Short rounds, gentle hints and a sensory considerate design.
+              Space to try again, without the pressure.</p
+            ></article
+          >
+          <article class="why-card"
+            ><span class="line-icon" aria-hidden="true">♡</span
+            ><span class="card-number">03</span
+            ><h3 data-i="why3Title">Growing, together.</h3
+            ><p data-i="why3Description"
+              >A window into the skills children practise, helping parents carry
+              little moments of learning into everyday life.</p
+            ></article
+          >
+        </div>
+      </section>
+      <section id="world" class="world-section section-space">
+        <div class="section-wrap">
+          <div class="center-heading"
+            ><span class="eyebrow" data-i="worldEyebrow"
+              >SMALL ADVENTURES. EVERYDAY SKILLS.</span
+            ><h2
+              ><span data-i="worldTitle1">Their world,</span>
+              <em data-i="worldTitle2">a little more possible.</em></h2
+            ><p data-i="worldDescription"
+              >Three thoughtfully chosen activities. So many little
+              opportunities to grow.</p
+            ></div
+          >
+          <div
+            class="game-tabs"
+            role="tablist"
+            aria-label="Explore Bloom activities"
+            data-aria="gameTabs"
+          >
+            <button
+              role="tab"
+              aria-selected="true"
+              aria-controls="game-panel"
+              id="tab-bag"
+              data-game="bag"
+              ><span aria-hidden="true">01</span
+              ><span data-i="bagTitle">Pack the bag</span></button
+            >
+            <button
+              role="tab"
+              aria-selected="false"
+              aria-controls="game-panel"
+              id="tab-laundry"
+              data-game="laundry"
+              tabindex="-1"
+              ><span aria-hidden="true">02</span
+              ><span data-i="laundryTitle">Sort the laundry</span></button
+            >
+            <button
+              role="tab"
+              aria-selected="false"
+              aria-controls="game-panel"
+              id="tab-market"
+              data-game="market"
+              tabindex="-1"
+              ><span aria-hidden="true">03</span
+              ><span data-i="marketTitle">The mini market</span></button
+            >
+          </div>
+          <div
+            id="game-panel"
+            class="game-panel"
+            role="tabpanel"
+            aria-labelledby="tab-bag"
+          >
+            <div class="game-description"
+              ><span class="pill" id="game-location"></span
+              ><h3 id="game-title"></h3><p id="game-description"></p
+              ><div class="skill-chips" id="game-skills"></div
+              ><div class="game-invitation"
+                ><span aria-hidden="true">↳</span
+                ><p data-i="tryPreview"
+                  >A tiny taste of Bloom. Try the interactive preview.</p
+                ></div
+              ><p class="prototype-note" data-i="previewNote"
+                >Website illustration of the experience. Book a demo to explore
+                the game prototype.</p
+              ></div
+            >
+            <div class="mini-game">
+              <div class="mini-game-top"
+                ><span class="tiny-brand"
+                  >bloom <span aria-hidden="true">✿</span></span
+                ><span class="preview-label" data-i="interactivePreview"
+                  >Interactive preview</span
+                ><button
+                  id="reset-game"
+                  class="reset-button"
+                  aria-label="Restart preview"
+                  data-aria="restart"
+                  >↻</button
+                ></div
+              >
+              <div id="preview-content"></div>
+              <div
+                class="game-feedback"
+                id="game-feedback"
+                role="status"
+                aria-live="polite"
+              ></div>
+            </div>
+          </div>
+          <div class="journey"
+            ><div
+              ><span>01</span
+              ><p data-i="journey1">Choose a familiar place</p></div
+            ><i aria-hidden="true">→</i
+            ><div
+              ><span>02</span
+              ><p data-i="journey2">Try a little activity</p></div
+            ><i aria-hidden="true">→</i
+            ><div
+              ><span>03</span
+              ><p data-i="journey3">Celebrate the little wins</p></div
+            ></div
+          >
+        </div>
+      </section>
+      <section id="parents" class="parents-section section-wrap section-space">
+        <div class="parent-visual">
+          <div class="dashboard">
+            <div class="dashboard-header"
+              ><span class="tiny-brand">bloom</span
+              ><span class="dashboard-parent" data-i="parentSpace"
+                >Parent space</span
+              ><span class="avatar">S</span></div
+            >
+            <div class="dashboard-greeting"
+              ><span data-i="dashGreeting">Little steps, lovely progress.</span
+              ><h3 data-i="dashName">Sam’s week at a glance</h3></div
+            >
+            <div class="dashboard-tags"
+              ><span class="pill" data-i="exampleProfile"
+                >Illustrative child profile</span
+              ><span data-i="thisWeek">This week</span></div
+            >
+            <div class="dashboard-chart"
+              ><div class="chart-title"
+                ><span data-i="skillsPractised">Skills practised</span
+                ><span aria-hidden="true">↗</span></div
+              ><div class="chart-row"
+                ><span data-i="planning">Planning</span
+                ><div
+                  ><i style="--bar: 76%; --bar-color: #b5a7cf"></i></div></div
+              ><div class="chart-row"
+                ><span data-i="sorting">Sorting</span
+                ><div
+                  ><i style="--bar: 90%; --bar-color: #a5bda7"></i></div></div
+              ><div class="chart-row"
+                ><span data-i="decisions">Decisions</span
+                ><div
+                  ><i style="--bar: 56%; --bar-color: #dbb99d"></i></div></div
+            ></div>
+            <div class="dashboard-insight"
+              ><span aria-hidden="true">✧</span
+              ><div
+                ><strong data-i="smallMoment">A small moment to build on</strong
+                ><p data-i="dashInsight"
+                  >Sam practised packing a bag. Try choosing tomorrow’s
+                  essentials together.</p
+                ></div
+              ></div
+            >
+            <div class="dashboard-bottom"
+              ><span data-i="screenTime">Screen time settings</span
+              ><span class="time-chip" data-i="parentLed">Parent led</span></div
+            >
+          </div>
+          <div class="parent-sticker"
+            ><span aria-hidden="true">♡</span
+            ><span data-i="parentSticker"
+              >Their little wins.<br />Your shared joy.</span
+            ></div
+          >
+          <span class="visual-caption" data-i="dashboardCaption"
+            >Parent dashboard concept · sample data</span
+          >
+        </div>
+        <div class="parent-copy"
+          ><span class="eyebrow" data-i="parentsEyebrow"
+            >FOR THE PEOPLE HELPING THEM GROW</span
+          ><h2
+            ><span data-i="parentsTitle1">Their adventure.</span><br /><em
+              data-i="parentsTitle2"
+              >You, by their side.</em
+            ></h2
+          ><p data-i="parentsDescription"
+            >You know your child best. Bloom’s parent space is designed to help
+            you see what they’re practising, find their next step and keep play
+            in balance.</p
+          ><ul class="feature-list"
+            ><li
+              ><span aria-hidden="true">✓</span
+              ><div
+                ><strong data-i="parentFeature1"
+                  >A little insight for every child</strong
+                ><p data-i="parentFeature1Body"
+                  >Individual profiles and progress that’s easy to follow.</p
+                ></div
+              ></li
+            ><li
+              ><span aria-hidden="true">✓</span
+              ><div
+                ><strong data-i="parentFeature2"
+                  >Play that fits your family</strong
+                ><p data-i="parentFeature2Body"
+                  >Screen time limits and parent controlled preferences.</p
+                ></div
+              ></li
+            ><li
+              ><span aria-hidden="true">✓</span
+              ><div
+                ><strong data-i="parentFeature3">Bring the learning home</strong
+                ><p data-i="parentFeature3Body"
+                  >Activity insights to help you practise together, beyond the
+                  screen.</p
+                ></div
+              ></li
+            ></ul
+          ><a href="#connect" class="text-link"
+            ><span data-i="seeTogether">Let’s explore it together</span
+            ><span aria-hidden="true">↗</span></a
+          ></div
+        >
+      </section>
+      <section class="care-section section-wrap">
+        <div
+          ><span class="eyebrow" data-i="careEyebrow"
+            >THOUGHTFUL IN ALL THE LITTLE WAYS</span
+          ><h2
+            ><span data-i="careTitle1">Made for different minds.</span><br /><em
+              data-i="careTitle2"
+              >With care in every detail.</em
+            ></h2
+          ></div
+        >
+        <div class="care-grid"
+          ><article
+            ><span aria-hidden="true">☁</span
+            ><h3 data-i="care1Title">A softer sensory world</h3
+            ><p data-i="care1Body"
+              >Quiet colours, clear layouts and adjustable sound and motion.</p
+            ></article
+          ><article
+            ><span aria-hidden="true">⌛</span
+            ><h3 data-i="care2Title">Progress without pressure</h3
+            ><p data-i="care2Body"
+              >Gentle guidance, short rounds and no countdowns or lost coins.</p
+            ></article
+          ><article
+            ><span aria-hidden="true">أ</span
+            ><h3 data-i="care3Title">A world that feels familiar</h3
+            ><p data-i="care3Body"
+              >Made in Qatar for children around the world, with everyday
+              scenarios in Arabic and English.</p
+            ></article
+          ><article
+            ><span aria-hidden="true">⌘</span
+            ><h3 data-i="care4Title">Thoughtful personalisation</h3
+            ><p data-i="care4Body"
+              >A roadmap for gradual difficulty changes and skill based
+              suggestions, with parents in control.</p
+            ></article
+          ></div
+        >
+      </section>
+      <section id="story" class="story-section section-wrap section-space">
+        <div class="story-art"
+          ><div class="story-ring"></div
+          ><span class="story-word" aria-hidden="true"
+            >play.<br />learn.<br /><em>bloom.</em></span
+          ><img
+            src="assets/bloom-celebrate.webp"
+            width="540"
+            height="812"
+            loading="lazy"
+            alt="Bloom character celebrating with both hands raised"
+            data-alt="celebrateAlt"
+          /><span class="story-flower" aria-hidden="true">✳</span
+          ><div class="qatar-note"
+            ><span aria-hidden="true">✦</span
+            ><span data-i="qatarNote"
+              >Imagined in Qatar.<br />Made for possibility.</span
+            ></div
+          ></div
+        >
+        <div class="story-copy"
+          ><span class="eyebrow" data-i="storyEyebrow"
+            >A SMALL TEAM. A MEANINGFUL MISSION.</span
+          ><h2
+            ><span data-i="storyTitle1">Every child deserves</span><br /><em
+              data-i="storyTitle2"
+              >a chance to bloom.</em
+            ></h2
+          ><p data-i="storyBody1"
+            >We’re a six person, multidisciplinary team from the University of
+            Doha for Science and Technology, bringing software, AI, security,
+            information systems and design together around one idea: purposeful
+            play.</p
+          ><p data-i="storyBody2"
+            >Bloom began with research and conversations with parents. Today,
+            we’re building and refining our early prototype, listening, learning
+            and taking our own small steps forward.</p
+          ><div class="story-facts"
+            ><div
+              ><strong>6</strong
+              ><span data-i="fact1">different perspectives</span></div
+            ><div
+              ><strong>3</strong
+              ><span data-i="fact2">core activities in our MVP plan</span></div
+            ><div
+              ><strong>1</strong><span data-i="fact3">shared purpose</span></div
+            ></div
+          ><div class="research-note"
+            ><span aria-hidden="true">↳</span
+            ><p data-i="researchNote"
+              >Research informed, family centred. Designed to complement the
+              support of parents, educators and therapists.</p
+            ></div
+          ></div
+        >
+      </section>
+      <section class="faq-section section-wrap section-space">
+        <div
+          ><span class="eyebrow" data-i="faqEyebrow"
+            >A LITTLE MORE ABOUT BLOOM</span
+          ><h2
+            ><span data-i="faqTitle1">Curious minds</span><br /><em
+              data-i="faqTitle2"
+              >welcome.</em
+            ></h2
+          ></div
+        >
+        <div class="faq-list">
+          <details
+            ><summary
+              ><span data-i="faq1Q">Who is Bloom designed for?</span
+              ><span aria-hidden="true">+</span></summary
+            ><p data-i="faq1A"
+              >Bloom is designed for children aged 8–11, particularly children
+              with autism and/or ADHD. The experience focuses on practical life
+              skills, with parents and caregivers involved along the way.</p
+            ></details
+          >
+          <details
+            ><summary
+              ><span data-i="faq2Q">Can we try the game today?</span
+              ><span aria-hidden="true">+</span></summary
+            ><p data-i="faq2A"
+              >Bloom is in the prototype stage. Our first playable experience
+              includes the home, map and laundry activity. Book a demo with our
+              team to see the current build and hear what we’re developing
+              next.</p
+            ></details
+          >
+          <details
+            ><summary
+              ><span data-i="faq3Q">What makes the experience different?</span
+              ><span aria-hidden="true">+</span></summary
+            ><p data-i="faq3A"
+              >Bloom brings everyday responsibility and basic money skills into
+              one calm, map based experience. Short activities, Qatar relevant
+              content, bilingual design and a parent dashboard are central to
+              our approach.</p
+            ></details
+          >
+          <details
+            ><summary
+              ><span data-i="faq4Q">Is Bloom a therapy or treatment?</span
+              ><span aria-hidden="true">+</span></summary
+            ><p data-i="faq4A"
+              >Bloom is a complementary learning tool, not a treatment or
+              diagnostic service. We are developing and evaluating the
+              experience; we do not claim that in game progress proves real
+              world learning outcomes.</p
+            ></details
+          >
+          <details
+            ><summary
+              ><span data-i="faq5Q"
+                >How can educators and partners get involved?</span
+              ><span aria-hidden="true">+</span></summary
+            ><p data-i="faq5A"
+              >We’d love to meet educators, specialists, family organisations
+              and potential partners who share our vision. Choose your role when
+              booking a demo and tell us what you’d like to explore together.</p
+            ></details
+          >
+        </div>
+      </section>
+      <section id="connect" class="connect-section section-wrap">
+        <span class="connect-spark" aria-hidden="true">✳</span
+        ><div class="eyebrow"
+          ><span class="status-dot"></span
+          ><span data-i="connectEyebrow"
+            >LET’S GROW SOMETHING MEANINGFUL</span
+          ></div
+        >
+        <h2
+          ><span data-i="connectTitle1">Big possibilities.</span><br /><em
+            data-i="connectTitle2"
+            >One little hello.</em
+          ></h2
+        ><p data-i="connectDescription"
+          >Meet the team, explore the prototype and discover what we’re
+          building. We’d love to show you around.</p
+        ><button class="button" id="open-demo"
+          ><span data-i="book">Book a demo</span
+          ><span aria-hidden="true">↗</span></button
+        ><a class="connect-email" href="mailto:bloom26qa@gmail.com"
+          >bloom26qa@gmail.com</a
+        ><span class="connect-flower" aria-hidden="true">✿</span
+        ><span class="connect-doodle" aria-hidden="true">⌁</span>
+      </section>
+    </main>
+    <footer class="footer section-wrap"
+      ><div class="footer-top"
+        ><div
+          ><a href="#main" class="brand" aria-label="Bloom home"
+            ><img
+              src="assets/bloom-logo.png"
+              width="397"
+              height="93"
+              alt="Bloom" /></a
+          ><p data-i="tagline">Play. Learn. Bloom.</p></div
+        ><p class="footer-thought" data-i="footerThought"
+          >Small steps today.<br />A world of possibilities tomorrow.</p
+        ><a
+          class="instagram-link"
+          href="https://www.instagram.com/bloom.play.qa/?hl=en"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            aria-hidden="true"
+          >
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle
+              cx="18"
+              cy="6"
+              r="1"
+              fill="currentColor"
+              stroke="none"
+            /></svg
+          ><span>@bloom.play.qa</span><span aria-hidden="true">↗</span></a
+        ></div
+      ><div class="footer-bottom"
+        ><span data-i="copyright">© 2026 Bloom. Made with care in Qatar.</span
+        ><div
+          ><button class="footer-link" id="privacy-open" data-i="privacy"
+            >Privacy</button
+          ><a href="#main"><span data-i="backTop">Back to top</span> ↑</a></div
+        ></div
+      ></footer
+    >
+    <dialog id="demo-dialog" aria-labelledby="demo-title">
+      <div class="dialog-header"
+        ><span class="eyebrow" data-i="demoEyebrow"
+          >YOUR LITTLE INTRODUCTION TO BLOOM</span
+        ><button
+          class="dialog-close"
+          data-close="demo-dialog"
+          aria-label="Close"
+          data-aria="close"
+          >×</button
+        ></div
+      ><h2 id="demo-title" data-i="demoTitle">Let’s meet.</h2
+      ><p class="dialog-intro" data-i="demoIntro"
+        >Tell us a little about yourself. We’ll help you explore the prototype
+        and arrange a time together.</p
+      >
+      <form id="demo-form">
+        <div class="form-row"
+          ><label
+            ><span data-i="nameLabel">Your name</span
+            ><input
+              name="name"
+              autocomplete="name"
+              maxlength="100"
+              required
+              data-placeholder="namePlaceholder"
+              placeholder="Your full name" /></label
+          ><label
+            ><span data-i="emailLabel">Email address</span
+            ><input
+              name="email"
+              type="email"
+              autocomplete="email"
+              maxlength="160"
+              required
+              placeholder="you@example.com"
+              dir="ltr" /></label
+        ></div>
+        <label
+          ><span data-i="roleLabel">I’m here as a...</span
+          ><select name="role" required
+            ><option value="" data-i="rolePlaceholder"
+              >Choose what fits you</option
+            ><option value="Parent / caregiver" data-i="roleParent"
+              >Parent or caregiver</option
+            ><option value="Educator / specialist" data-i="roleEducator"
+              >Educator or specialist</option
+            ><option value="Partner / investor" data-i="rolePartner"
+              >Potential partner or investor</option
+            ><option value="Curious visitor" data-i="roleVisitor"
+              >Curious visitor</option
+            ></select
+          ></label
+        >
+        <label
+          ><span data-i="messageLabel"
+            >What would you like to explore? (optional)</span
+          ><textarea
+            name="message"
+            rows="3"
+            maxlength="2000"
+            data-placeholder="messagePlaceholder"
+            placeholder="Your interests, organisation or a good time to connect..."
+          ></textarea>
+        </label>
+        <p class="email-explanation" data-i="emailExplanation"
+          >This opens your email app with a prepared request to
+          bloom26qa@gmail.com. Send the email there to request your demo; a time
+          is confirmed by our team.</p
+        >
+        <button type="submit" class="button form-submit"
+          ><span data-i="prepareEmail">Prepare my demo email</span
+          ><span aria-hidden="true">↗</span></button
+        >
+        <div id="email-fallback" hidden
+          ><p role="status" data-i="emailFallback"
+            >Your email draft is ready. If your email app didn’t open, copy the
+            request and email it to bloom26qa@gmail.com.</p
+          ><button
+            type="button"
+            id="copy-request"
+            class="text-link"
+            data-i="copyRequest"
+            >Copy request</button
+          ><textarea
+            id="request-text"
+            readonly
+            rows="5"
+            aria-label="Your prepared email request"
+            data-aria="requestLabel"
+          ></textarea
+          ><span id="copy-status" role="status"></span
+        ></div>
+      </form>
+    </dialog>
+    <dialog id="privacy-dialog" aria-labelledby="privacy-title"
+      ><div class="dialog-header"
+        ><span class="eyebrow">BLOOM</span
+        ><button
+          class="dialog-close"
+          data-close="privacy-dialog"
+          aria-label="Close"
+          data-aria="close"
+          >×</button
+        ></div
+      ><h2 id="privacy-title" data-i="privacyTitle">A little clarity.</h2
+      ><p data-i="privacyBody1"
+        >This website does not send your demo form to a server or store its
+        contents. It prepares an email in your email app. Only when you send
+        that email does the Bloom team receive the information you choose to
+        share.</p
+      ><p data-i="privacyBody2"
+        >Your language, theme and reduced motion preferences are saved in this
+        browser. The activity previews run locally and are not assessments.
+        Google Fonts is used to display our typefaces and receives standard
+        network request information.</p
+      ><p data-i="privacyBody3"
+        >For demo requests, please share your own contact details rather than
+        children’s personal or health information. For questions or to request
+        deletion of an email enquiry, contact:</p
+      ><a class="text-link" href="mailto:bloom26qa@gmail.com"
+        >bloom26qa@gmail.com</a
+      ></dialog
+    >
+    <noscript
+      ><div class="noscript-note"
+        >Please enable JavaScript for Arabic, interactive previews and the demo
+        form. You can also email
+        <a href="mailto:bloom26qa@gmail.com">bloom26qa@gmail.com</a> to book a
+        demo.</div
+      ></noscript
+    >
+  </body>
+</html>

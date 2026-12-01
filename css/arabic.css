@@ -1,0 +1,162 @@
+/* Arabic typography and direction-specific layouts. */
+html[dir="rtl"] {
+  --sans: "Noto Sans Arabic", Arial, sans-serif;
+  --serif: "Noto Sans Arabic", Arial, sans-serif;
+}
+html[dir="rtl"] h1,
+html[dir="rtl"] h2 {
+  letter-spacing: -0.045em;
+  font-weight: 500;
+  line-height: 1.35;
+}
+html[dir="rtl"] em {
+  font-style: normal;
+  font-weight: 500;
+}
+html[dir="rtl"] .hero h1 {
+  font-size: clamp(49px, 5.5vw, 72px);
+  margin-block: 20px;
+}
+html[dir="rtl"] .eyebrow {
+  letter-spacing: 0;
+  font-size: 11px;
+}
+html[dir="rtl"] h2 {
+  font-size: clamp(31px, 3.4vw, 45px);
+}
+html[dir="rtl"] .hero-art,
+html[dir="rtl"] .story-art {
+  direction: ltr;
+}
+html[dir="rtl"] .title-spark {
+  inset-inline-end: 8px;
+  top: 94px;
+}
+html[dir="rtl"] .art-caption {
+  font-family: var(--sans);
+  font-style: normal;
+  font-size: 11px;
+}
+html[dir="rtl"] .hero-meta {
+  font-size: 9px;
+}
+html[dir="rtl"] .hero-description {
+  font-size: 14px;
+}
+html[dir="rtl"] .game-description h3 {
+  font-family: var(--sans);
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+html[dir="rtl"] .story-word {
+  font-family: "DM Serif Display", Georgia, serif;
+}
+html[dir="rtl"] .story-word em {
+  font-style: italic;
+}
+html[dir="rtl"] .hello-note,
+html[dir="rtl"] .growth-note,
+html[dir="rtl"] .qatar-note {
+  direction: rtl;
+}
+html[dir="rtl"] .story-facts strong {
+  font-family: "DM Serif Display", serif;
+}
+html[dir="rtl"] .journey > i {
+  transform: rotate(180deg);
+}
+html[dir="rtl"] .footer-thought {
+  font-size: 15px;
+}
+html[dir="rtl"] .parent-sticker {
+  right: auto;
+  left: -30px;
+}
+html[dir="rtl"] .faq-list details > p {
+  padding: 0 0 21px 28px;
+}
+
+/* Tablet and mobile Arabic adjustments, in their existing cascade order. */
+@media (max-width: 850px) {
+  html[dir="rtl"] .hero h1 {
+    font-size: 47px;
+  }
+  html[dir="rtl"] .hero-art {
+    margin-left: 0;
+    margin-right: -70px;
+  }
+}
+@media (max-width: 640px) {
+  html[dir="rtl"] .hero h1 {
+    font-size: 54px;
+    line-height: 1.35;
+  }
+  html[dir="rtl"] .hero-description {
+    font-size: 13px;
+  }
+  html[dir="rtl"] .hero-art {
+    margin: 12px auto 0;
+  }
+  html[dir="rtl"] .hero h1 > span:nth-of-type(2) {
+    display: block;
+  }
+  html[dir="rtl"] h2 {
+    font-size: 33px;
+  }
+  html[dir="rtl"] .eyebrow {
+    font-size: 9px;
+  }
+  html[dir="rtl"] .why-card {
+    padding: 24px 85px 24px 24px;
+  }
+  html[dir="rtl"] .line-icon {
+    left: auto;
+    right: 24px;
+  }
+  html[dir="rtl"] .card-number {
+    right: auto;
+    left: 19px;
+  }
+  html[dir="rtl"] .why-card h3 {
+    padding-right: 0;
+  }
+  html[dir="rtl"] .game-tabs button {
+    font-size: 9px;
+    padding-inline: 5px;
+  }
+  html[dir="rtl"] .game-description h3 {
+    font-size: 27px;
+  }
+  html[dir="rtl"] .care-section h2 {
+    font-size: 27px;
+  }
+  html[dir="rtl"] .connect-section h2 {
+    font-size: 40px;
+  }
+  html[dir="rtl"] .parent-sticker {
+    left: -14px;
+  }
+  html[dir="rtl"] .footer-thought {
+    font-size: 11px;
+  }
+  html[dir="rtl"] .connect-section .eyebrow {
+    font-size: 8px;
+  }
+}
+@media (max-width: 360px) {
+  html[dir="rtl"] .hero h1 {
+    font-size: 46px;
+  }
+}
+@media (max-width: 640px) {
+  html[dir="rtl"] .header #navigation > a {
+    font-size: 10px;
+  }
+}
+@media (min-width: 641px) {
+  html[dir="rtl"] .card-number {
+    right: auto;
+    left: 28px;
+  }
+}
